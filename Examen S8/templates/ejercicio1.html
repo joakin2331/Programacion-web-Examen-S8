@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 1</title>
+</head>
+<body>
+    <h2>Calculo de compras</h2>
+    <form method="POST">
+                    Ingresa tu nombre
+        <input type="text" name="nombre" required><br>
+                     Ingresa tu edad
+        <input type="number" name="edad" required><br>
+        Ingresa la cantidad de tarros de pintura a comprar
+        <input type="number" name="cantidad" required><br>
+        <input type="submit" value="Calcular">
+    </form>
+
+    {% if resultado %}
+        <h3>Resultado:</h3>
+        <p>{{ resultado }}</p>
+    {% endif %}
+</body>
+</html>
